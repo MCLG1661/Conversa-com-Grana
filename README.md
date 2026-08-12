@@ -105,6 +105,19 @@ Exemplo:
 
 ---
 
+## 🏗️ Arquitetura Visual
+
+A arquitetura abaixo representa uma possível evolução do **Conversa com Grana**
+para uma aplicação conversacional completa, conectando interface, IA, regras
+de negócio e persistência de dados.
+
+<img width="800" height="400" alt="ChatGPT Image 12 de ago  de 2026, 20_41_38" src="https://github.com/user-attachments/assets/73006662-f934-4af6-9773-68683187e965" />
+
+> ⚠️ A arquitetura é conceitual e representa a visão de evolução do produto.
+> Esses componentes não estão integralmente implementados na versão atual.
+
+
+
 ## 🧠 PRD — Product Requirements Document
 
 O projeto foi estruturado a partir de um PRD contendo :
