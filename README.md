@@ -10,7 +10,7 @@
 ![Status](https://img.shields.io/badge/Status-Conceito-blue)
 
 O **Conversa com Grana** é um conceito de produto digital criado para explorar como
-Inteligência Artificial Generativa e Vibe Coding podem ser utilizados na concepção
+Inteligência Artificial Generativa e Vibe Coding podem ser utilizados na concepção 
 de uma experiência de organização financeira baseada em linguagem natural.
 
 A proposta substitui formulários e fluxos complexos por uma interação conversacional,
