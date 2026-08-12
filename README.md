@@ -4,7 +4,7 @@
 
 ![Generative AI](https://img.shields.io/badge/Generative%20AI-Product%20Concept-8A2BE2)
 ![Prompt Engineering](https://img.shields.io/badge/AI-Prompt%20Engineering-412991)
-![Vibe Coding](https://img.shields.io/badge/Development-Vibe%20Coding-6C63FF)
+![Vibe Coding](https://img.shields.io/badge/Development-Vibe%20Coding-6C63FF) 
 ![Product Design](https://img.shields.io/badge/Product-MVP%20Design-2E8B57)
 ![DIO](https://img.shields.io/badge/DIO-LUPO%20Bootcamp-5A0FC8)
 ![Status](https://img.shields.io/badge/Status-Conceito-blue)
