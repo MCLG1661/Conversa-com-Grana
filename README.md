@@ -1,105 +1,337 @@
-# 🗣️ Conversa com Grana - App de Finanças Para Organização de Finanças Pessoais via ChatApp com Vibe Coding
+# 🗣️ Conversa com Grana 
+
+*Conceito de Assistente Conversacional para Finanças Pessoais desenvolvido com Vibe Coding*
+
+![Generative AI](https://img.shields.io/badge/Generative%20AI-Product%20Concept-8A2BE2)
+![Prompt Engineering](https://img.shields.io/badge/AI-Prompt%20Engineering-412991)
+![Vibe Coding](https://img.shields.io/badge/Development-Vibe%20Coding-6C63FF)
+![Product Design](https://img.shields.io/badge/Product-MVP%20Design-2E8B57)
+![DIO](https://img.shields.io/badge/DIO-LUPO%20Bootcamp-5A0FC8)
+![Status](https://img.shields.io/badge/Status-Conceito-blue)
+
+O **Conversa com Grana** é um conceito de produto digital criado para explorar como
+Inteligência Artificial Generativa e Vibe Coding podem ser utilizados na concepção
+de uma experiência de organização financeira baseada em linguagem natural.
+
+A proposta substitui formulários e fluxos complexos por uma interação conversacional,
+na qual o usuário poderia registrar gastos, definir metas e consultar informações
+financeiras utilizando texto ou voz.
+
+O projeto foi desenvolvido durante o desafio **Automatizando Processos**, do
+Bootcamp **LUPO — Primeiros Passos com Inteligência Artificial**, na DIO.
+
+> Este repositório documenta o conceito, PRD e processo de criação do produto.
+> A aplicação completa não está implementada nesta versão.
 
 ---
 
-## ✨ O que é Vibe Coding
+## 🎯 Problema
 
-**Vibe Coding** é uma forma leve e criativa de desenvolver com IA, baseada em **conversas naturais e bem estruturadas**. Você não precisa escrever código linha por linha. Em vez disso, aprende a **guiar a IA** descrevendo suas ideias de forma clara, com **intenção e contexto**. Em outras palavras:
+Aplicativos de finanças pessoais frequentemente exigem :
 
-> Você mostra a vibe da sua ideia e a IA transforma em solução (ou em um caminho para ela).
+- Cadastro manual de gastos
+- Categorização
+- Criação de orçamentos
+- Navegação por diferentes telas
+- Conhecimento de termos financeiros
 
----
-
-## Desafio
-
-Problema: Muitas pessoas não conseguem manter um controle financeiro porque os aplicativos exigem muita entrada de dados manual, e a criação de orçamentos é vista como algo tedioso. 
-
-É preciso uma solução que permita **controlar as finanças por meio de uma conversa simples**, com **agentes de IA** capazes de criar **planos de economia personalizados e automatizados**. Você deve utilizar as ideias de **Vibe Coding** e **MVP (Produto Mínimo Viável)** para desenvolver o **conceito de um aplicativo** que resolva o problema citado.
-
----
-
-## 🎯 O problema que ele resolve
-
-Apps de finanças são tediosos e abandonados. 
-Conversa com Grana usa linguagem natural para tornar o controle financeiro tão simples quanto mandar um áudio.
+Essa complexidade pode dificultar a adoção por usuários que desejam apenas organizar
+suas finanças de maneira simples.
 
 ---
 
-## 🤖 Meu PRD (prompt final)
+## 💡 Proposta
 
-# Contexto
-Quero criar um aplicativo de Organização de Finanças Pessoais chamado "Conversa com Grana" que funcione 100% via chat com IA. O usuário nunca precisa preencher formulários – tudo é resolvido em linguagem natural.
+O **Conversa com Grana** explora uma experiência baseada em conversa.
 
-# Problema
-Apps de finanças são chatos e manuais. As pessoas desistem porque precisam categorizar cada gasto, criar planilhas ou entender jargões. Minha solução: uma conversa tão simples quanto falar com um amigo.
+Exemplo :
 
-# Público-Alvo
-Jovens adultos (18-35 anos) que ganham entre 1-5 salários mínimos, nunca organizaram finanças e acham o assunto intimidante.
+> “Gastei R$ 50 no iFood ontem.”
 
-# Funcionalidades-Chave (prioridade MVP)
-1. **Registro por voz/texto livre**: "Gastei 50 reais no Ifood ontem" → IA registra automático
-2. **Categorização inteligente**: IA aprende e sugere tags tipo "alimentação-fora"
-3. **Meta conversacional**: "Quero economizar 1000 reais em 2 meses" → IA calcula e avisa
-4. **Agente com personalidade**: Tom amigável e motivador, nunca julgador. Dá "tapinhas nas costas"
-5. **Relatório em linguagem natural**: "Meu pior gasto do mês?" → IA responde com frase + emoji
+A experiência conceitual prevê que o sistema:
 
-# Diferencial competitivo
-- Zero formulários (diferente do Mobills)
-- Personalidade de coach positivo (diferente do Organizze, mais seco)
-- IA que sugere corte de gastos sem ser invasiva
-
-# Entregável da IA
-Quero que você gere:
-1. Um fluxo de telas (descrição ou ASCII art)
-2. O comportamento do Agente Financeiro (tom, falas de exemplo)
-3. Um plano de MVP com 5 funcionalidades priorizadas
-4. Como validar o app com 10 usuários em 1 semana
-
-Use linguagem simples, prática e em português.
+1. Interprete a mensagem
+2. Identifique valor e contexto
+3. Categorize a despesa
+4. Registre a informação
+5. Responda de forma simples e amigável
 
 ---
 
-## 📸 Interações com a IA
+## 👥 Público-Alvo
 
-![Print 1]([*IA gerando fluxo de telas*](https://copilot.microsoft.com/shares/95ycifiWe4GxzqB2hFGFt)
+O conceito foi pensado principalmente para :
 
-![Print 2]([*IA definindo personalidade do agente*](https://copilot.microsoft.com/shares/pages/U76AnyHU3zUvai1XRGtk4)
-
----
-
-## 💡 Resumo do App
-- **Registro**: "Gastei R$35 no almoço" → IA salva automático
-- **Metas**: "Quero economizar R$1000" → IA calcula aporte mensal
-- **Relatórios**: "Mostra meu pior gasto" → IA responde com gráfico em texto
+- Jovens adultos
+- Pessoas iniciando sua organização financeira
+- Usuários que evitam planilhas
+- Pessoas que preferem interações conversacionais
+- Usuários com pouca familiaridade com ferramentas financeiras
 
 ---
 
-## 🧠 Reflexão do processo
+## ✨ Funcionalidades Prioritárias do MVP
 
-### O que funcionou bem ?
+💬 Registro por Linguagem Natural
 
-- A IA entendeu o tom "amigável" quando usei exemplos de falas proibidas
-- Pedir fluxo de telas em ASCII art gerou algo visual mesmo sem código
+Exemplo:
 
-### O que não funcionou ?
+`Gastei 50 reais no iFood ontem.`
 
-- A primeira versão do PRD estava genérica; precisei adicionar "exemplos de frases proibidas"
-- O Lovable cortou respostas longas no plano grátis
+🏷️ Categorização
 
-## O que aprendi sobre conversar com IAs ?
+O sistema identifica uma possível categoria para o gasto.
 
-- **Contexto é tudo**: "Crie um app de finanças" é muito vago; "Crie um app onde o usuário fala 'gastei X' e a IA responde com emoji" funciona melhor
-- **Exemplos negativos ajudam**: Dizer o que a IA NÃO deve fazer (ex: "nunca julgue o usuário") melhorou 80% o tom
-- **Iteração rápida**: 3 prompts pequenos > 1 prompt gigante
+🎯 Metas Financeiras
+
+Exemplo:
+
+`Quero economizar R$ 1.000 em dois meses.`
+
+🤖 Agente com Personalidade
+
+Tom:
+
+- Amigável
+- Motivador
+- Claro
+- Não julgador
+
+📊 Relatórios Conversacionais
+
+Exemplo:
+
+`Qual foi meu maior gasto do mês?`
 
 ---
 
-## 🔗 Links
+## 🧠 PRD — Product Requirements Document
 
-- Meu perfil na DIO : https://web.dio.me/users/mclguedes?tab=achievements
+O projeto foi estruturado a partir de um PRD contendo :
 
---- 
+- Contexto
+- Problema
+- Público-alvo
+- Funcionalidades prioritárias
+- Diferenciais
+- Comportamento do agente
+- Estrutura de MVP
+- Estratégia inicial de validação
 
-## 💬 Conclusão
+O PRD foi utilizado como instrumento de comunicação com a IA durante o processo
+de Vibe Coding.
 
-Vibe Coding é sobre clareza, curiosidade e criatividade, não sobre perfeição técnica. O verdadeiro objetivo aqui é aprender a pensar junto com a IA, transformando ideias em conceitos reais e enxergando a tecnologia como uma extensão do seu raciocínio criativo. Cada interação é um experimento, quanto mais clara for sua intenção, mais surpreendente será o resultado.
+---
+
+## 🔄 Fluxo Conceitual
+
+```text
+Usuário
+   ↓
+Mensagem / Voz
+   ↓
+Interpretação em Linguagem Natural
+   ↓
+Identificação da Intenção
+   ↓
+┌──────────────────────────┐
+│ Registrar gasto          │
+│ Criar meta               │
+│ Consultar informação     │
+│ Solicitar recomendação   │
+└─────────────┬────────────┘
+              ↓
+       Processamento
+              ↓
+        Resposta Natural
+              ↓
+           Usuário
+
+```
+---
+
+## 🤖 Comportamento do Agente
+
+O agente foi concebido para utilizar uma comunicação :
+
+- Simples
+- Positiva
+- Direta
+- Sem julgamentos
+- Sem excesso de jargões financeiros
+
+A personalidade faz parte da proposta de experiência do produto.
+
+---
+
+## 🧪 Processo de Vibe Coding
+
+O desenvolvimento conceitual seguiu um ciclo iterativo:
+
+```text
+Ideia
+ ↓
+Prompt inicial
+ ↓
+Resposta da IA
+ ↓
+Avaliação
+ ↓
+Ajuste do contexto
+ ↓
+Novo prompt
+ ↓
+Refinamento
+ ↓
+PRD e MVP
+```
+---
+
+## 💡 Aprendizados
+
+Durante o processo, alguns aprendizados foram especialmente relevantes:
+
+Contexto melhora a resposta
+
+Instruções genéricas geraram resultados genéricos.
+
+Ao detalhar comportamento, público e exemplos de interação, as respostas se tornaram
+mais alinhadas à proposta do produto.
+
+Exemplos ajudam a controlar o tom
+
+Fornecer exemplos do que o agente deveria ou não fazer ajudou a tornar a personalidade
+mais consistente.
+
+Iteração é parte do processo
+
+O projeto reforçou a ideia de que Vibe Coding não depende de um único prompt perfeito,
+mas de ciclos rápidos de tentativa, avaliação e refinamento.
+
+---
+
+## 🧩 Diferencial Conceitual
+
+O produto foi pensado para reduzir a fricção existente em ferramentas tradicionais
+de finanças pessoais.
+
+Em vez de :
+
+```tex
+Formulário
+ ↓
+Categoria
+ ↓
+Valor
+ ↓
+Data
+ ↓
+Descrição
+```
+A experiência proposta seria :
+
+```text
+Conversa
+ ↓
+Interpretação
+ ↓
+Registro
+```
+---
+
+## 🛠️ Conceitos Aplicados
+
+**Generative AI** - Apoio à concepção do produto
+
+**Prompt Engineering** - Estruturação das instruções 
+
+**Vibe Coding** - Processo iterativo de criação
+
+**PRD** - Definição do produto
+
+**MVP** - Priorização de funcionalidades
+
+**Agent Design** - Personalidade e comportamento
+
+**Product Thinking** - Definição de problema e solução
+
+---
+
+## 🚀 Possíveis Evoluções
+
+O conceito pode evoluir para uma aplicação real incorporando :
+
+- Interface de chat
+- Speech-to-Text
+- LLM
+- Persistência de transações
+- Banco de dados
+- Classificação automática de despesas
+- Dashboard
+- Metas financeiras
+- Histórico de conversas
+- APIs bancárias
+- Autenticação
+- Guardrails
+- Privacidade de dados
+- Avaliação das respostas do agente
+
+Uma arquitetura futura poderia assumir :
+
+```text
+Usuário
+  ↓
+Chat / Voz
+  ↓
+LLM
+  ↓
+Ferramentas
+  ↓
+Banco de Dados
+  ↓
+Regras Financeiras
+  ↓
+Resposta
+```
+---
+
+## ⚠️ Escopo
+
+O **Conversa com Grana** é atualmente um **conceito de produto e exercício de Vibe Coding**.
+
+O projeto documenta :
+
+- Problema
+- Solução proposta
+- PRD
+- Funcionalidades de MVP
+- Personalidade do agente
+- Processo de prompting
+- Reflexões sobre a experiência
+
+A versão atual não representa um aplicativo financeiro funcional.
+
+---
+
+## 🎓 Contexto Acadêmico
+
+Projeto desenvolvido no desafio **Automatizando Processos**, integrante do
+Bootcamp:
+
+**LUPO — Primeiros Passos com Inteligência Artificial | DIO**
+
+---
+
+## 👨‍💻 Autor
+
+**Marcus Guedes**
+
+Marketing | Data Science | Inteligência Artificial | Gestão de Projetos
+
+GitHub: MCLG1661
+
+LinkedIn: Marcus Guedes
+
+---
+
+💬 **Conversa com Grana — transformando organização financeira em uma experiência conversacional.**
