@@ -336,6 +336,26 @@ Bootcamp:
 
 ---
 
+## 📚 Documentação do Projeto
+
+O **Conversa com Grana** foi estruturado como um conceito de produto, com documentação voltada à definição da experiência, requisitos e comportamento esperado do assistente.
+
+### 📄 Product Requirements Document (PRD)
+
+O PRD apresenta a visão do produto, problema, público-alvo, proposta de valor, funcionalidades do MVP, requisitos, guardrails, métricas e possíveis caminhos para uma implementação futura.
+
+➡️ [Consultar o PRD](docs/PRD.md)
+
+### 💬 Conversas de exemplo
+
+Os cenários conversacionais demonstram como o assistente poderia interpretar registros de despesas, metas, consultas, mensagens ambíguas e correções, além de exemplificar os limites de atuação do agente.
+
+➡️ [Ver conversas de exemplo](examples/conversas-exemplo.md)
+
+> **Status:** este repositório representa um conceito de produto e não uma aplicação financeira funcional.
+
+---
+
 ## 👨‍💻 Autor
 
 **Marcus Guedes**
