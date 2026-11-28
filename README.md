@@ -23,7 +23,7 @@ Bootcamp **LUPO — Primeiros Passos com Inteligência Artificial**, na DIO.
 > Este repositório documenta o conceito, PRD e processo de criação do produto.
 > A aplicação completa não está implementada nesta versão.
 
-## English overview
+## English Overview
 
 A product concept for a conversational personal finance assistant. It explores how natural-language interactions and AI-assisted prototyping could help users organize financial information.
 
