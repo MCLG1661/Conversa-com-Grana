@@ -2,12 +2,12 @@
 
 *Conceito de Assistente Conversacional para Finanças Pessoais desenvolvido com Vibe Coding*
 
-![Generative AI](https://img.shields.io/badge/Generative%20AI-Product%20Concept-8A2BE2)
-![Prompt Engineering](https://img.shields.io/badge/AI-Prompt%20Engineering-412991)
-![Vibe Coding](https://img.shields.io/badge/Development-Vibe%20Coding-6C63FF) 
-![Product Design](https://img.shields.io/badge/Product-MVP%20Design-2E8B57)
-![DIO](https://img.shields.io/badge/DIO-LUPO%20Bootcamp-5A0FC8)
-![Status](https://img.shields.io/badge/Status-Conceito-blue)
+![Generative AI](docs/badges/badge-c67baf870dc52e5d4b37.svg)
+![Prompt Engineering](docs/badges/badge-0d98b5653d8e732b922b.svg)
+![Vibe Coding](docs/badges/badge-4b69ab03b55435177a60.svg) 
+![Product Design](docs/badges/badge-cb620c9f37238ae62be9.svg)
+![DIO](docs/badges/badge-b75fc9e81827c8bd60c5.svg)
+![Status](docs/badges/badge-0960785f9ab9031e0944.svg)
 
 O **Conversa com Grana** é um conceito de produto digital criado para explorar como
 Inteligência Artificial Generativa e Vibe Coding podem ser utilizados na concepção 
